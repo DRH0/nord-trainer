@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/nord-trainer/static/css/main.f1f7755b.css",
-    "main.js": "/nord-trainer/static/js/main.ba276bf4.js",
+    "main.js": "/nord-trainer/static/js/main.6f46b3c9.js",
     "static/js/453.c9cc75f4.chunk.js": "/nord-trainer/static/js/453.c9cc75f4.chunk.js",
     "index.html": "/nord-trainer/index.html",
     "main.f1f7755b.css.map": "/nord-trainer/static/css/main.f1f7755b.css.map",
-    "main.ba276bf4.js.map": "/nord-trainer/static/js/main.ba276bf4.js.map",
+    "main.6f46b3c9.js.map": "/nord-trainer/static/js/main.6f46b3c9.js.map",
     "453.c9cc75f4.chunk.js.map": "/nord-trainer/static/js/453.c9cc75f4.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.f1f7755b.css",
-    "static/js/main.ba276bf4.js"
+    "static/js/main.6f46b3c9.js"
   ]
 }
